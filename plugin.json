@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "ruah.compaction",
+	"version": "0.1.0",
+	"title": "Compaction fix",
+	"description": "Keeps compaction from failing with \"Summarization hit the token limit\": a summary thinks at most at medium and may use the model's whole output limit.",
+	"icon": "history"
+}

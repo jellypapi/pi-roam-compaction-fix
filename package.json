@@ -1,0 +1,39 @@
+{
+	"name": "pi-roam-compaction-fix",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Pi Roam plugin: keeps compaction from failing with \"Summarization hit the token limit\".",
+	"license": "MIT",
+	"author": "Seeheon Lee",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/jellypapi/pi-roam-compaction-fix.git"
+	},
+	"homepage": "https://github.com/jellypapi/pi-roam-compaction-fix#readme",
+	"bugs": {
+		"url": "https://github.com/jellypapi/pi-roam-compaction-fix/issues"
+	},
+	"keywords": [
+		"pi-roam",
+		"pi-roam-plugin",
+		"compaction"
+	],
+	"type": "module",
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.5",
+		"@earendil-works/pi-roam": "1.11.0",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\""
+	}
+}
